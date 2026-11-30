@@ -1,0 +1,17 @@
+{
+  "name": "extractor-meta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lee Meta (solo lectura) y deja métricas, alcance y estado de anuncios en BigQuery, al lado de DataJunta. Pedido 160.",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node src/servidor.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "googleapis": "^140.0.1"
+  }
+}
